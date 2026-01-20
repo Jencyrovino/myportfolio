@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jency Rovino | Portfolio</title>
+
+<!-- FontAwesome for tech icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+    --primary: #2563eb;
+    --dark: #111827;
+    --light: #f9fafb;
+    --card: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--light);
+    color: #374151;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+h2 {
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 26px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    margin-top: 20px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #e0e7ff;
+    color: #1e40af;
+    padding: 10px 14px;
+    border-radius: 22px;
+    font-size: 14px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.project-tech span {
+    background: #f0f9ff;
+    color: #1e40af;
+    padding: 6px 12px;
+    border-radius: 18px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.item h3 {
+    margin-top: 0;
+    color: var(--dark);
+}
+
+.item ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+footer {
+    background: var(--dark);
+    color: #d1d5db;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Jency Rovino</h1>
+    <p>B.Sc. Information Technology | Web & Application Developer</p>
+</header>
+
+<section>
+    <h2>Professional Summary</h2>
+    <div class="card">
+        <p>
+            Highly motivated and adaptable IT undergraduate with a strong passion for technology and application development. Skilled in creating practical, user-focused solutions using low-code platforms as well as full-stack development. Eager to contribute to innovative projects, collaborate in dynamic teams, and enhance technical expertise while delivering meaningful results. Seeking for an organization where I can develop my skills to benefit the organization and myself. 
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+    <div class="card skills">
+        <span><i class="fa-brands fa-windows"></i> Power Apps</span>
+        <span><i class="fa-solid fa-repeat"></i> Power Automate</span>
+        <span><i class="fa-solid fa-folder"></i> SharePoint</span>
+        <span><i class="fa-solid fa-chart-column"></i> Power BI</span>
+        <span><i class="fa-brands fa-python"></i> Python</span>
+        <span><i class="fa-brands fa-html5"></i> HTML & CSS</span>
+        <span><i class="fa-brands fa-react"></i> React (Basics)</span>
+        <span><i class="fa-solid fa-database"></i> MySQL</span>
+        <span><i class="fa-solid fa-file-lines"></i> Test Case Design</span>
+    </div>
+</section>
+
+<section>
+    <h2>Internship Experience</h2>
+
+    <div class="card item">
+        <h3>ELGi Equipments Limited — Coimbatore, India</h3>
+        <p>Intern | April 2025 – July 2025</p>
+        <p>Roles: Power Apps Developer | Tester | Workflow Automation</p>
+        <ul>
+            <li>Developed Inventory Management Application "Stock Tracker" to monitor stock levels and optimize inventory processes.</li>
+            <li>Prepared and executed detailed test cases to validate system functionality and ensure accurate data handling.</li>
+            <li>Built an Intern Management System to manage intern records and workflows efficiently.</li>
+            <li>Automated approvals, PDF generation, and data processing using Power Automate, improving efficiency.</li>
+        </ul>
+    </div>
+
+    <div class="card item">
+        <h3>I-BACUS Tech Solutions Private Limited — Coimbatore, India</h3>
+        <p>MERN Stack Intern | November 2025 – Present</p>
+        <ul>
+            <li>Developing full-stack web applications using MongoDB, Express.js, React, and Node.js.</li>
+            <li>Creating RESTful APIs and integrating front-end components with back-end services for seamless functionality.</li>
+            <li>Collaborating in an Agile environment to deliver features efficiently and maintain code quality.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <div class="card item">
+        <h3>Tamil Voice Assistant (Paper Presentation)</h3>
+        <div class="project-tech">
+            <span><i class="fa-solid fa-microphone"></i> NLP</span>
+            <span><i class="fa-brands fa-python"></i> Python</span>
+        </div>
+        <ul>
+            <li>Designed a voice assistant for Tamil speakers to improve accessibility for native language users.</li>
+            <li>Applied NLP techniques for accurate voice recognition and response handling.</li>
+            <li>Enhanced usability and user interaction for non-English speakers.</li>
+        </ul>
+    </div>
+
+    <div class="card item">
+        <h3>Faculty Database Management System (Team Project | Ongoing)</h3>
+        <div class="project-tech">
+            <span><i class="fa-solid fa-database"></i> MySQL</span>
+            <span><i class="fa-brands fa-html5"></i> HTML</span>
+            <span><i class="fa-brands fa-react"></i> React</span>
+        </div>
+        <ul>
+            <li>Developed a system to manage faculty records at PSGR Krishnammal College for Women.</li>
+            <li>Implemented features to add, update, delete, and search records efficiently.</li>
+            <li>Improved administrative workflow and record accuracy.</li>
+        </ul>
+    </div>
+
+    <div class="card item">
+        <h3>Stock Tracker (ELGi Internship Project)</h3>
+        <div class="project-tech">
+            <span><i class="fa-brands fa-windows"></i> Power Apps</span>
+            <span><i class="fa-solid fa-repeat"></i> Power Automate</span>
+        </div>
+        <ul>
+            <li>Developed an Inventory Management App to track stock levels in real-time.</li>
+            <li>Designed user-friendly dashboards and forms for efficient data entry and reporting.</li>
+            <li>Tested system functionality thoroughly using test cases to ensure reliability.</li>
+        </ul>
+    </div>
+
+    <div class="card item">
+        <h3>Intern Management System (ELGi Internship Project)</h3>
+        <div class="project-tech">
+            <span><i class="fa-brands fa-windows"></i> Power Apps</span>
+            <span><i class="fa-solid fa-repeat"></i> Power Automate</span>
+        </div>
+        <ul>
+            <li>Built an app to manage intern records, workflows, and tasks efficiently.</li>
+            <li>Automated routine processes such as approvals and notifications using Power Automate.</li>
+            <li>Improved accessibility and operational efficiency for intern management.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section>
+    <h2>Education</h2>
+    <div class="card">
+        <p>Degree: Bachelor of Science in Information Technology</p>
+        <p>College: PSGR Krishnammal College for Women</p>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: <a href="mailto:jencyrovino@gmail.com">jencyrovino@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/jency-rovino-1048b9285" target="_blank">https://www.linkedin.com/in/jency-rovino-1048b9285</a></p>
+    </div>
+</section>
+
+
+<footer>
+    © 2026 Jency Rovino | Portfolio
+</footer>
+
+</body>
+</html>
